@@ -1,0 +1,4 @@
+configuration,mean_gap,optimum_found,runs
+BPSO,0.0461,4,30
+baseline,0.0784,0,30
+best EA,0.0496,3,30

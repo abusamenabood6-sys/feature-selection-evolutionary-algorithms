@@ -1,0 +1,23 @@
+configuration,reference,measure,mean_difference,better,equal,worse,p,p_holm,experiment
+survival=generational,baseline,best_fitness,-0.07074,1,0,19,0.00014,0.0014,operators
+parent_selection=tournament,baseline,best_fitness,0.03111,15,1,4,0.00582,0.05234,operators
+survival=mu_plus_lambda,baseline,best_fitness,0.03081,15,1,4,0.00657,0.05259,operators
+combined,baseline,best_fitness,0.0265,11,5,4,0.01347,0.09428,operators
+parent_selection=rank,baseline,best_fitness,0.01936,14,0,6,0.05427,0.32564,operators
+mutation=adaptive,baseline,best_fitness,-0.02485,6,2,12,0.0936,0.46802,operators
+crossover=uniform,baseline,best_fitness,-0.02481,5,0,15,0.13044,0.52176,operators
+crossover=arithmetic,baseline,best_fitness,-0.01515,7,1,12,0.21958,0.65875,operators
+parent_selection=roulette,baseline,best_fitness,0.0119,11,3,6,0.26561,0.65875,operators
+mutation=swap,baseline,best_fitness,-0.00511,9,1,10,0.93584,0.93584,operators
+baseline,BPSO,best_fitness,-0.03225,4,1,25,0.00017,0.00033,ea_vs_swarm
+best EA,BPSO,best_fitness,-0.00346,13,1,16,0.57385,0.57385,ea_vs_swarm
+best EA,BPSO,test_f1,-0.02094,10,4,16,0.51709,1.0,ea_vs_swarm
+baseline,BPSO,test_f1,0.01976,15,1,14,0.81197,1.0,ea_vs_swarm
+baseline,BPSO,test_accuracy,0.00667,14,3,13,0.36051,0.72102,ea_vs_swarm
+best EA,BPSO,test_accuracy,0.00556,11,9,10,0.37174,0.72102,ea_vs_swarm
+baseline,BPSO,best_fitness,-0.04598,3,2,25,2e-05,3e-05,without_ACL_Risk_Score
+best EA,BPSO,best_fitness,-0.0106,9,6,15,0.06955,0.06955,without_ACL_Risk_Score
+baseline,BPSO,test_f1,-0.05153,11,4,15,0.26903,0.53806,without_ACL_Risk_Score
+best EA,BPSO,test_f1,0.01203,12,6,12,0.64743,0.64743,without_ACL_Risk_Score
+best EA,BPSO,test_accuracy,0.00167,9,8,13,0.65576,1.0,without_ACL_Risk_Score
+baseline,BPSO,test_accuracy,-0.00278,10,6,14,0.6749,1.0,without_ACL_Risk_Score

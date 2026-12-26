@@ -1,0 +1,32 @@
+{
+  "EA": {
+    "population_size": 20,
+    "generations": 100,
+    "Pm": 0.05,
+    "Pc": 0.8
+  },
+  "BPSO": {
+    "swarm_size": 20,
+    "iterations": 100,
+    "w": 0.9,
+    "c": 1.5,
+    "v_max": 6.0
+  },
+  "combined_operators": {
+    "mutation": "bit_flip",
+    "crossover": "single_point",
+    "parent_selection": "tournament",
+    "survival": "mu_plus_lambda"
+  },
+  "best_EA": {
+    "name": "parent_selection=tournament",
+    "population_size": 20,
+    "generations": 100,
+    "Pm": 0.05,
+    "Pc": 0.8,
+    "mutation": "bit_flip",
+    "crossover": "single_point",
+    "parent_selection": "tournament",
+    "survival": "elitist"
+  }
+}
